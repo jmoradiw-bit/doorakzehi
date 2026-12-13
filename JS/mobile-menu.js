@@ -68,7 +68,7 @@
 
               <div class="mobile-menu-section-title">
                 <span class="menu-symbol">⌕</span>
-                بزرگ‌نمایی شجره‌نامه
+                بزرگ‌نمایی 1 شجره‌نامه
               </div>
 
               <div class="mobile-zoom-row">
